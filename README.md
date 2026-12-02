@@ -14,6 +14,17 @@ Add a URL-prefix property for `https://iman-fard.github.io/`. Choose HTML tag ve
 
 Keep the verification tag after verification. Indexing and ranking are controlled by Google and are not guaranteed.
 
+## Pages
+
+- `/` — English profile (`en`, x-default)
+- `/fa/` — Persian profile (`fa`, RTL)
+
+Both pages share one Person entity (`https://iman-fard.github.io/#person`) in JSON-LD, link to each other with `hreflang`, and are listed in `sitemap.xml` with `xhtml:link` alternates. Shared styles are in `assets/site.css`.
+
 ## Editorial policy
 
-Only supplied public professional facts are included. English aliases appear visibly and in Person structured data. Persian aliases are omitted pending spelling confirmation and explicit approval to display them, so structured data remains representative of visible content. Do not add hidden keywords or alternate pages targeting each spelling.
+All career facts come from the owner-reviewed profile evidence (`content/profile.json` in the private platform repository). AI, MCP and agent work is described as current development in lab environments, not as production deployments. English and Persian name spellings supplied by the owner appear visibly on both pages and in `alternateName`, so structured data matches visible content. No hidden text, doorway pages or per-spelling pages.
+
+## Photograph
+
+No photograph is published yet. After the owner approves a real photograph, add it as `assets/iman-maalhagh-fard.jpg` (square, at least 800×800, EXIF removed), add `image` to the Person JSON-LD and `og:image` on both pages, and replace the `IF` monogram with an `<img>` that has localized alt text.

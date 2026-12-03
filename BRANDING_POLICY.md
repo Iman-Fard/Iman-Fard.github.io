@@ -12,7 +12,7 @@ Owner instruction, effective December 3, 2026. Applies to this platform, approve
 
 ## Legitimate entity SEO
 
-The owner-confirmed identity variants are: Iman Maalhagh Fard; Iman Maalhagh; Iman Fard; ایمان مع الحق فرد; ایمان مع الحق; ایمان مالحق فرد; ایمان مالحق; ایمان مال حق فرد.
+Use only the owner-confirmed identity aliases already recorded in the Person JSON-LD. Do not add speculative spellings or expose a list in visitor content.
 
 Use these genuine aliases in Person alternateName where appropriate, excluding the current canonical name from redundant alternateName values. Link both language representations to one stable #person identifier. ProfilePage.mainEntity and genuine published author references reuse it. Preserve verified LinkedIn and ORCID sameAs references. ORCID is identity, not a qualification or publication claim.
 

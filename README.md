@@ -1,6 +1,6 @@
 # Iman Maalhagh Fard
 
-Public professional landing page for Iman Maalhagh Fard, Senior Network Administrator in Ontario, Canada.
+Public professional landing page for Iman Maalhagh Fard, Senior Network Administrator with international enterprise technology experience.
 
 - Website: https://iman-fard.github.io/
 - LinkedIn: https://www.linkedin.com/in/iman-fard
@@ -23,8 +23,10 @@ Both pages share one Person entity (`https://iman-fard.github.io/#person`) in JS
 
 ## Editorial policy
 
-All career facts come from the owner-reviewed profile evidence (`content/profile.json` in the private platform repository). AI, MCP and agent work is described as current development in lab environments, not as production deployments. English and Persian name spellings supplied by the owner appear visibly on both pages and in `alternateName`, so structured data matches visible content. No hidden text, doorway pages or per-spelling pages.
+All career facts come from the owner-reviewed profile evidence (`content/profile.json` in the private platform repository). AI, MCP and agent work is described as current development in lab environments, not as production deployments. Each page displays only its approved canonical name. Owner-confirmed aliases are represented as genuine Person `alternateName` identity data, with a stable entity ID and verified profile references; no visitor-facing spelling list is rendered. No hidden text, doorway pages or per-spelling pages.
 
 ## Photograph
 
 No photograph is published yet. After the owner approves a real photograph, add it as `assets/iman-maalhagh-fard.jpg` (square, at least 800×800, EXIF removed), add `image` to the Person JSON-LD and `og:image` on both pages, and replace the `IF` monogram with an `<img>` that has localized alt text.
+
+Permanent content policy: [BRANDING_POLICY.md](BRANDING_POLICY.md). Branch changes require owner approval before merge/public deployment. Preserve all verification tags, canonical/hreflang URLs, robots/sitemap settings and factual career/education/resume records.

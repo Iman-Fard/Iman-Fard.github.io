@@ -70,3 +70,5 @@ footer p{margin:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 html[dir=rtl] h1 .sub{text-align:right}
 html[dir=ltr] h1 .sub{text-align:left}
+
+.professional-portrait{display:block}.professional-portrait img{display:block;width:220px;height:auto;border-radius:18px;border:1px solid #ffffff33}@media(max-width:700px){.professional-portrait img{width:min(260px,100%)}}

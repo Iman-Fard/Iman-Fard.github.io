@@ -25,3 +25,6 @@ Preserve canonical/hreflang URLs, robots/indexing settings, verification tags, s
 Every release/editorial review must check visible canonical identity, naturally international copy, permitted factual location exceptions and truthful alias/schema relationships. Publication drafts and third-party profile copy must follow this policy before author approval. Do not merge Claude-owned studies/profile branches to apply it; provide an isolated handoff and reconcile conflicts before integration. Existing resumes are preserved unless separately authorized for factual/prose changes.
 
 References: https://schema.org/alternateName ; https://developers.google.com/search/docs/appearance/structured-data/profile-page .
+
+## Canonical professional portrait
+The owner approved the Desktop professional portrait on December 4, 2026. Reuse this photograph across languages, author identities and approved profiles. Mechanical resizing/compression and metadata removal only; no facial alteration or generated replacement. Keep AVIF/WebP/JPEG variants, natural canonical-name alt text, consistent Person.image and portrait-aware sharing cards. Do not imply image indexing or profile updates without verification.

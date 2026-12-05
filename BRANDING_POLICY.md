@@ -28,3 +28,6 @@ References: https://schema.org/alternateName ; https://developers.google.com/sea
 
 ## Canonical professional portrait
 The owner approved the Desktop professional portrait on December 4, 2026. Reuse this photograph across languages, author identities and approved profiles. Mechanical resizing/compression and metadata removal only; no facial alteration or generated replacement. Keep AVIF/WebP/JPEG variants, natural canonical-name alt text, consistent Person.image and portrait-aware sharing cards. Do not imply image indexing or profile updates without verification.
+
+### Google-managed photo exception
+On December 4, 2026 the owner instructed: leave all Google photos as recently added. Preserve existing Google account, Google Developer and other Google-managed profile photos. Do not replace or synchronize those photos automatically. This exception does not change the approved canonical portrait on the professional websites, GitHub or LinkedIn.
